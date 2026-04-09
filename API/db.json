@@ -1,0 +1,39 @@
+{
+  "expenses": [
+    {
+      "id": "1775680261174",
+      "description": "enchiladas",
+      "amount": 100,
+      "category": "Food",
+      "date": "2026-04-08"
+    },
+    {
+      "id": "1775680270372",
+      "description": "cinema",
+      "amount": 500,
+      "category": "Leisure",
+      "date": "2026-04-08"
+    },
+    {
+      "id": "1775680278605",
+      "description": "foco",
+      "amount": 10,
+      "category": "Home",
+      "date": "2026-04-08"
+    },
+    {
+      "id": "1775680282117",
+      "description": "foco",
+      "amount": 10,
+      "category": "Food",
+      "date": "2026-04-08"
+    },
+    {
+      "id": "1775680286283",
+      "description": "foco",
+      "amount": 10,
+      "category": "Food",
+      "date": "2026-04-08"
+    }
+  ]
+}
